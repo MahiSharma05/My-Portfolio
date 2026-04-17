@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="user/profile.html" class="user-btn">User</a></li>
+            <li><a href="admin/login.html" class="admin-btn">Admin</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="glitch" data-text="Welcome to My Portfolio">Welcome to My Portfolio</h1>
+                <p>Exploring the intersection of creativity and technology</p>
+                <a href="#projects" class="cta-button">View Projects</a>
+            </div>
+            <div id="hero-canvas"></div>
+        </section>
+    </main>
+
+    <script src="js/three-scene.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 

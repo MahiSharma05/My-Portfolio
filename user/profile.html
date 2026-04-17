@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - Portfolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/user-profile.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../projects.html">Projects</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="profile.html" class="active user-btn">User</a></li>
+            <li><a href="../admin/login.html" class="admin-btn">Admin</a></li>
+        </ul>
+    </nav>
+
+    <main class="profile-container">
+        <div class="profile-header">
+            <div class="profile-content">
+                <div class="profile-avatar">
+                    <img src="../assets/default-avatar.png" alt="Profile Avatar" id="profileImage">
+                    <div class="avatar-overlay">
+                        <label for="avatarInput" class="change-avatar-btn">Change Photo</label>
+                        <input type="file" id="avatarInput" accept="image/*" hidden>
+                    </div>
+                </div>
+                <h1 class="glitch" data-text="User Profile">User Profile</h1>
+            </div>
+            <div id="profile-canvas"></div>
+        </div>
+
+        <div class="profile-content-grid">
+            <section class="profile-section">
+                <h2>Personal Information</h2>
+                <form id="personalInfoForm" class="profile-form">
+                    <div class="form-group">
+                        <input type="text" id="fullName" required>
+                        <label for="fullName">Full Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone">
+                        <label for="phone">Phone</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="bio" rows="4"></textarea>
+                        <label for="bio">Bio</label>
+                    </div>
+                    <button type="submit" class="save-btn">Save Changes</button>
+                </form>
+            </section>
+
+            <section class="profile-section">
+                <h2>Account Settings</h2>
+                <form id="accountSettingsForm" class="profile-form">
+                    <div class="form-group">
+                        <input type="password" id="currentPassword">
+                        <label for="currentPassword">Current Password</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="newPassword">
+                        <label for="newPassword">New Password</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="confirmPassword">
+                        <label for="confirmPassword">Confirm Password</label>
+                    </div>
+                    <button type="submit" class="save-btn">Update Password</button>
+                </form>
+            </section>
+
+            <section class="profile-section">
+                <h2>Preferences</h2>
+                <div class="preferences-grid">
+                    <div class="preference-item">
+                        <label class="switch">
+                            <input type="checkbox" id="emailNotifications">
+                            <span class="slider"></span>
+                        </label>
+                        <span>Email Notifications</span>
+                    </div>
+                    <div class="preference-item">
+                        <label class="switch">
+                            <input type="checkbox" id="darkMode">
+                            <span class="slider"></span>
+                        </label>
+                        <span>Dark Mode</span>
+                    </div>
+                    <div class="preference-item">
+                        <label class="switch">
+                            <input type="checkbox" id="twoFactorAuth">
+                            <span class="slider"></span>
+                        </label>
+                        <span>Two-Factor Authentication</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="../js/user-profile-scene.js"></script>
+    <script src="../js/user-profile.js"></script>
+</body>
+</html> 

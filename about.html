@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/about.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="user/profile.html" class="user-btn">User</a></li>
+            <li><a href="admin/login.html" class="admin-btn">Admin</a></li>
+        </ul>
+    </nav>
+
+    <main class="about-container">
+        <div class="about-header">
+            <div class="about-content">
+                <h1 class="glitch" data-text="About Me">About Me</h1>
+                <p class="subtitle">Creative Developer & Designer</p>
+            </div>
+            <div id="about-canvas"></div>
+        </div>
+
+        <section class="about-section">
+            <div class="about-card">
+                <h2>My Journey</h2>
+                <p>With over 3 years of experience in web development and design, I've had the opportunity to work on diverse projects that have shaped my expertise in creating immersive digital experiences.</p>
+            </div>
+            <div class="about-card">
+                <h2>Expertise</h2>
+                <ul class="expertise-list">
+                    <li>3D Web Development</li>
+                    <li>Interactive Design</li>
+                    <li>Creative Coding</li>
+                    <li>UI/UX Design</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="timeline-section">
+            <h2>Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Web Developer</h3>
+                        <p class="timeline-date">2024 - Present</p>
+                        <p>Leading development of innovative web applications with focus on 3D and interactive experiences.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Creative Developer</h3>
+                        <p class="timeline-date">2022 - 2024</p>
+                        <p>Developed interactive web experiences and creative coding solutions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Web Designer</h3>
+                        <p class="timeline-date">2020 - 2022</p>
+                        <p>Created modern and responsive web designs for small businesses and startups.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/about-scene.js"></script>
+</body>
+</html> 
